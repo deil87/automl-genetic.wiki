@@ -55,3 +55,7 @@ Grafana has connector for Prometheus so we can run it for visualisation
     docker run -d -p 3000:3000 --name=grafana  grafana/grafana
 
 Open http://localhost:3000/ in your browser.
+
+Demo:
+
+![Demo](https://yadi.sk/d/MnqipheO3Rs3of)
