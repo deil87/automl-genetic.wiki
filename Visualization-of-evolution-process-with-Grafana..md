@@ -46,13 +46,13 @@ scrape_configs:
 ```
 And run container:
 
-    deil@Spiridonovs-MacBook-Pro $ docker run --network automl-net -p 9090:9090 -v /tmp/prometheus.yml:/etc/prometheus/prometheus.yml  prom/prometheus
+    > docker run --network automl-net -p 9090:9090 -v /tmp/prometheus.yml:/etc/prometheus/prometheus.yml  prom/prometheus
 
 ### Grafana:
 
 Grafana has connector for Prometheus so we can run it for visualisation
 
-    docker run -d -p 3000:3000 --name=grafana  grafana/grafana
+   > docker run -d -p 3000:3000 --name=grafana  grafana/grafana
 
 Open http://localhost:3000/ in your browser.
 
