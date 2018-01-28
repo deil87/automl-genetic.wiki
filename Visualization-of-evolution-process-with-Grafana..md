@@ -59,5 +59,5 @@ Open http://localhost:3000/ in your browser.
 Demo:
 
 <p align="center">
-  <img src="https://github.com/deil87/automl-genetic/raw/master/doc/images/Grafana_configuration.gif" width="350"/>
+  <img src="https://github.com/deil87/automl-genetic/raw/master/doc/images/Grafana_configuration.gif" width="100%"/>
 </p>
