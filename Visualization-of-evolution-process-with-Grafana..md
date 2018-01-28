@@ -58,4 +58,6 @@ Open http://localhost:3000/ in your browser.
 
 Demo:
 
-![Demo](https://yadi.sk/d/MnqipheO3Rs3of)
+<p align="center">
+  <img src="doc/images/Grafana_configuration.gif" width="350"/>
+</p>
