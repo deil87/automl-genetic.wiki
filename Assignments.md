@@ -1,5 +1,5 @@
 ## Requirements:
-Each assignment should be completed and submitted as a pull request(PR) [this](https://github.com/deil87/automl-genetic) this repository. 
+Each assignment should be completed and submitted as a pull request(PR) into [this](https://github.com/deil87/automl-genetic) repository. 
 
 ## Acceptance criteria:
 1. All functionality should be covered with unit tests. Number and quality of tests will be taken into account during grading.
