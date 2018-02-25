@@ -9,3 +9,4 @@ Each assignment should be completed and submitted as a pull request(PR) into [th
 ## Assignments:
 1. [Automatic detection dependant variable's type](https://github.com/deil87/automl-genetic/wiki/Assignment-%231)
 2. [Sampling strategies](https://github.com/deil87/automl-genetic/wiki/Assignment-%232)
+3. [Strategies of splitting search process into timeboxes](https://github.com/deil87/automl-genetic/wiki/Assignment-%233)
