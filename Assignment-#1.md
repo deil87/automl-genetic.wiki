@@ -3,7 +3,7 @@ Implement part of the autoML's algorithm, namely, method of detection type of a 
 
 Implementation should be on top of Apache Spark. 
 
-Depending on whether input dataset is big or not suggest different approaches to tackle this task. In case of big dataset some heuristics could be applied to get a good enough estimation of cardinality(type) of a dependant variable.
+Depending on whether input dataset is big or not suggest different approaches to tackle this task. In case of big dataset some heuristics could be applied to get a good enough estimation of cardinality(type) of a dependant variable. If algorithm of determining how big dataset is seems to be too bold it is ok to introduce more fine tuned scale or thresholds.
 
 ### Signature and interfaces:
 
