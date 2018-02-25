@@ -1,5 +1,5 @@
 ### Description:
-Add implementation for a simple perceptron [SigmoidNorm]. Add a wrapper for our algorithm. 
+Add implementation for a simple perceptron [Sine]. Add a wrapper for our algorithm. 
 
 
 ### Implementation details:
