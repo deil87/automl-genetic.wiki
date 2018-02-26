@@ -11,7 +11,7 @@ Each assignment should be completed and submitted as a pull request(PR) into the
 2. [Sampling strategies](https://github.com/deil87/automl-genetic/wiki/Assignment-%232)
 3. [Strategies of splitting search process into timeboxes](https://github.com/deil87/automl-genetic/wiki/Assignment-%233)
 4. [Implement benchmarks for Glass and Balance data sets](https://github.com/deil87/automl-genetic/wiki/Assignment-%234)
-5. [Implement benchmarks for Breast and Ecoli data sets](https://github.com/deil87/automl-genetic/wiki/Assignment-%233)
+5. [Implement benchmarks for Breast and Ecoli data sets](https://github.com/deil87/automl-genetic/wiki/Assignment-%2311)
 6. [Implementing base algorithms: Sigmoid Perceptron](https://github.com/deil87/automl-genetic/wiki/Assignment-%235-(Sigmoid-perceptron))
 7. [Implementing base algorithms: Gaussian Perceptron](https://github.com/deil87/automl-genetic/wiki/Assignment-%236-(Gaussian-perceptron))
 8. [Implementing base algorithms: SigmoidNorm Perceptron](https://github.com/deil87/automl-genetic/wiki/Assignment-%237-(SigmoidNorm-perceptron))
