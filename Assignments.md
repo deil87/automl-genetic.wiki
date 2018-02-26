@@ -1,5 +1,5 @@
 ## Requirements:
-Each assignment should be completed and submitted as a pull request(PR) into the[current](https://github.com/deil87/automl-genetic) repository. 
+Each assignment should be completed and submitted as a pull request(PR) into the [current](https://github.com/deil87/automl-genetic) repository. 
 
 ## Acceptance criteria:
 1. All functionality should be covered with unit tests. Number and quality of tests will be taken into account during grading.
@@ -10,3 +10,8 @@ Each assignment should be completed and submitted as a pull request(PR) into the
 1. [Automatic detection dependant variable's type](https://github.com/deil87/automl-genetic/wiki/Assignment-%231)
 2. [Sampling strategies](https://github.com/deil87/automl-genetic/wiki/Assignment-%232)
 3. [Strategies of splitting search process into timeboxes](https://github.com/deil87/automl-genetic/wiki/Assignment-%233)
+4. [Implement benchmark for Glass and Balance data sets](https://github.com/deil87/automl-genetic/wiki/Assignment-%233)
+5. [Strategies of splitting search process into timeboxes](https://github.com/deil87/automl-genetic/wiki/Assignment-%233)
+6. [Strategies of splitting search process into timeboxes](https://github.com/deil87/automl-genetic/wiki/Assignment-%233)
+7. [Strategies of splitting search process into timeboxes](https://github.com/deil87/automl-genetic/wiki/Assignment-%233)
+8. [Strategies of splitting search process into timeboxes](https://github.com/deil87/automl-genetic/wiki/Assignment-%233)
