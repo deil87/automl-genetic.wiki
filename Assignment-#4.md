@@ -1,5 +1,5 @@
 ### Description:
-Implement benchmark for Glass and Balance datasets from UCI. Download data and place it under benchmark directory. Create tests that will run AutoML processes and return ensembles.
+Implement benchmark for Glass and Balance datasets from UCI. Download data and place it under benchmark directory in a corresponding directory. Create test for each dataset and verify that AutoML will be able to return optimal solution.
 
 
 ### Implementation details:
