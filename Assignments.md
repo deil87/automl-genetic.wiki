@@ -7,11 +7,11 @@ Each assignment should be completed and submitted as a pull request(PR) into the
 3. PR should be approved by you supervisor, not necessarily merged. Solution should be adjusted with comments and suggestions from PR's thread.
 
 ## Assignments:
-1. [Automatic detection dependant variable's type](https://github.com/deil87/automl-genetic/wiki/Assignment-%231)
+1. [Automatic detection of the dependant variable's type](https://github.com/deil87/automl-genetic/wiki/Assignment-%231)
 2. [Sampling strategies](https://github.com/deil87/automl-genetic/wiki/Assignment-%232)
 3. [Strategies of splitting search process into timeboxes](https://github.com/deil87/automl-genetic/wiki/Assignment-%233)
 4. [Implement benchmark for Glass and Balance data sets](https://github.com/deil87/automl-genetic/wiki/Assignment-%233)
-5. [Strategies of splitting search process into timeboxes](https://github.com/deil87/automl-genetic/wiki/Assignment-%233)
+5. [Implement benchmark for Breast and Ecoli data sets](https://github.com/deil87/automl-genetic/wiki/Assignment-%233)
 6. [Strategies of splitting search process into timeboxes](https://github.com/deil87/automl-genetic/wiki/Assignment-%233)
 7. [Strategies of splitting search process into timeboxes](https://github.com/deil87/automl-genetic/wiki/Assignment-%233)
 8. [Strategies of splitting search process into timeboxes](https://github.com/deil87/automl-genetic/wiki/Assignment-%233)
